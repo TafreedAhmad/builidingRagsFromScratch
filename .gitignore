@@ -1,2 +1,22 @@
-
+# Secrets
 .env
+
+# Virtual environments
+.venv/
+.venv312/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Chroma databases (if you save one later)
+chroma_db/
+*.sqlite3
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
