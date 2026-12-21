@@ -14,12 +14,13 @@ A collection of retrieval-augmented generation (RAG) systems, from a basic retri
 
 | # | Notebook | What it builds | Key techniques |
 |---|---|---|---|
-| 1 | `rag_basics.ipynb` | End-to-end RAG pipeline | Tokenization, embeddings, cosine similarity, chunking, Chroma, LCEL chains |
-| 2 | `rag_query_transformations.ipynb` | Query rewriting for better recall | Multi-query, RAG-Fusion with Reciprocal Rank Fusion, decomposition, step-back, HyDE |
-| 3 | `rag_routing_v2.ipynb` | Routing and structured search | Structured output, LLM routing, embedding routing, natural language to metadata filters |
-| 4 | `rag_indexing.ipynb` | Advanced indexing | Summary-based multi-representation index, RAPTOR design, ColBERT late interaction |
-| 5 | `rag_crag.ipynb` | Corrective RAG agent | LangGraph state machine, chunk grading, query rewriting, live web search |
-| 6 | `rag_adaptive.ipynb` | Adaptive RAG agent | Three-way routing, three LLM graders, self-correction with loop limits |
+| 1 | `ragFromScratch.ipynb` | End-to-end RAG pipeline | Tokenization, embeddings, cosine similarity, chunking, Chroma, LCEL chains |
+| 2 | `queryTransformations.ipynb` | Query rewriting for better recall | Multi-query, RAG-Fusion with Reciprocal Rank Fusion, decomposition, step-back, HyDE |
+| 3 | `routing.ipynb` | Question routing | Structured output, LLM routing, embedding-based semantic routing |
+| 4 | `queryConstruction.ipynb` | Structured search | Natural language to metadata filters over real YouTube data |
+| 5 | `multiRepresentationIndexing.ipynb` | Advanced indexing | Summary-based multi-representation index, RAPTOR design, ColBERT late interaction |
+| 6 | `langraph_crag.ipynb` | Corrective RAG agent | LangGraph state machine, chunk grading, query rewriting, live web search |
+| 7 | `adaptiveRAG.ipynb` | Adaptive RAG agent | Three-way routing, three LLM graders, self-correction with loop limits |
 
 ## Architecture: Adaptive RAG agent
 
@@ -98,7 +99,7 @@ python3.12 -m venv .venv312
 ```
 
 ### 3. Add your keys
-Copy `.env.example` to `.env` and fill in your keys. `.env` is listed in `.gitignore` and is never committed.
+Copy `env.example` to `.env` and fill in your keys. `.env` is listed in `.gitignore` and is never committed.
 
 > **LangSmith region:** set `LANGSMITH_ENDPOINT` to the API address for your account's region.
 
